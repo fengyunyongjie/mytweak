@@ -1,0 +1,41 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: fengyn
+Label: MyTweak Repository
+Suite: stable
+Version: 1.0
+Codename: ios
+Components: main
+Description: iOS 插件源，按包提供 rootful / rootless 构建
+Architectures: iphoneos-arm iphoneos-arm64
+Date: Wed, 02 Dec 2026 11:20:38 GMT
+MD5Sum:
+ a83e602f205a9f68e7b4fd9d22d8ea11 6227 Packages
+ 0aaba755852f71eb14e2199bd1c945b9 2179 Packages.gz
+ 514a7f87e77c9f82a503afc5ea0e6259 2396 Packages.bz2
+ dd5463af0d80382132068b85b5ce1811 2076 Packages.xz
+SHA1:
+ c079a98ef3c821f11a8a0019c6359e82241aab0a 6227 Packages
+ 376e7678953907ec5500b69dfd45b1a88c306537 2179 Packages.gz
+ f8584edb49208c60ee144719bbd2406e4daf7e8d 2396 Packages.bz2
+ 5a6593e6b6c314f904e72807e47a3554c06c3743 2076 Packages.xz
+SHA256:
+ 3b7eed421efaaf8ab8f248cb640d37519880418357ba401692ab241d273b0b16 6227 Packages
+ fc85e9041165aa756efe14886ffe3dce99cefe632d0e1e57792acc29cfce38ab 2179 Packages.gz
+ fc92ad0903fa7bb604d14384cea8ba717bddc59deebbb6ac3c3815a97d94b427 2396 Packages.bz2
+ 08a5218b75250ba9a8f52ba04f88ed0cbaa32c63fcd8ca6d90296e343915a6c9 2076 Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iQHPBAEBCAA5FiEEBdF4pez3RpfdQ96vcErSeFvgF2wFAmsgxcYbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMCwzAAoJEHBK0nhb4BdsP9MMAJ8AfZ7++pCZqsxk/EjF
+Swa/mCCXfgDAoUq/PTbkitbc7r2hgfTyZdBQ0QxYqbCHFO89NtOWeEBiRx5Bk8xC
+LGEDmvhFyx17uhYSOe377a5yfol9bkMWPf90rReaSn7/WEH8tPdc/d7BXjlX783s
+NyzHBefriDr2a817NXgPC+aHtNsdBYxVsSXQuFNT5jLLhmY2IGZZJau4W4u4SeG0
+j0cfdw9511O0xuTCg+bzCTgc1VwRDmOSUL3QU9kw0VFdb8h6jfry152DcCyqKsuQ
+oy4EUzGghOS/bttPYIfcdb54UEwWcBJYYEG+I+RgJPAIEWenP3XFylAGrk3UTZit
+P6nBIq2IJvnhuqvr7b/QUchi5oRHqEBE+t8WVu4EdPP4jE8qy1fSQm4In1qWMyux
+9ICsukpNGkQg67kcAHmIpoZ5M9+Rxlze+kQACEBqLqPxkD797GFSrAFOfzUfU27F
+THtKkQ3eKhQQ5nBmcxYGJTg4dn+dkbm5eCXzinaKHwiIkw==
+=bw+F
+-----END PGP SIGNATURE-----
