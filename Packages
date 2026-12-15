@@ -123,6 +123,22 @@ Description: P0 jailbreak-level virtual device fingerprint hook for offline SDK 
 Author: VirtualDeviceLab
 Name: VirtualDeviceTweak
 
+Package: com.vdlab.virtualdevicetweak
+Version: 0.1.3
+Architecture: iphoneos-arm64
+Maintainer: VirtualDeviceLab
+Installed-Size: 332
+Depends: mobilesubstrate
+Filename: debs/com.vdlab.virtualdevicetweak_0.1.3_iphoneos-arm64.deb
+Size: 66696
+MD5sum: f2506407fa1bff9fadbf32a7be223a01
+SHA1: 79f2dab61e617a9326e0d2ca59b18ba7c7dfb32b
+SHA256: 43d31622611942f26f83165e5180b2082ea39ee7292d7d678b605775eb612efe
+Section: Tweaks
+Description: P0 jailbreak-level virtual device fingerprint hook for offline SDK testing.
+Author: VirtualDeviceLab
+Name: VirtualDeviceTweak
+
 Package: com.yourcompany.ack
 Version: 0.0.1-1000+stable20260515
 Architecture: iphoneos-arm
