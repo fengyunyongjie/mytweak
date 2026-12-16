@@ -107,6 +107,21 @@ Description: HTTP file digest and approved configuration restore service for the
 Author: VDLab
 Name: VirtualDevice Instance Status
 
+Package: com.vdlab.instance-status
+Version: 1.3.7
+Architecture: iphoneos-arm64
+Maintainer: VDLab
+Installed-Size: 212
+Filename: debs/com.vdlab.instance-status_1.3.7_iphoneos-arm64.deb
+Size: 28198
+MD5sum: 67e46376a0a82b3993292063df30f562
+SHA1: 7f40af6eb9c4e90e29d0fe7db2a809d0992a832a
+SHA256: 38c600a6eb0a91bd94ef480c540dca911fd5b1e038865c21145495615109513f
+Section: Utilities
+Description: IPv4 HTTP status, instance management and runtime reads with optional authorization for VirtualDeviceTweak.
+Author: VDLab
+Name: VirtualDevice Instance Status
+
 Package: com.vdlab.virtualdevicetweak
 Version: 0.1.2
 Architecture: iphoneos-arm64
@@ -134,6 +149,22 @@ Size: 66696
 MD5sum: f2506407fa1bff9fadbf32a7be223a01
 SHA1: 79f2dab61e617a9326e0d2ca59b18ba7c7dfb32b
 SHA256: 43d31622611942f26f83165e5180b2082ea39ee7292d7d678b605775eb612efe
+Section: Tweaks
+Description: P0 jailbreak-level virtual device fingerprint hook for offline SDK testing.
+Author: VirtualDeviceLab
+Name: VirtualDeviceTweak
+
+Package: com.vdlab.virtualdevicetweak
+Version: 0.1.6
+Architecture: iphoneos-arm64
+Maintainer: VirtualDeviceLab
+Installed-Size: 352
+Depends: mobilesubstrate
+Filename: debs/com.vdlab.virtualdevicetweak_0.1.6_iphoneos-arm64.deb
+Size: 72016
+MD5sum: 53ea235faecb66e9c17a9c96eb404301
+SHA1: 6cac55ea6f4ee653c5a8d750450b58c816adfd54
+SHA256: 408cba0cad6b8ca47db58bb9aff6de2c993a52806a60a4f43635ec5ad0e32418
 Section: Tweaks
 Description: P0 jailbreak-level virtual device fingerprint hook for offline SDK testing.
 Author: VirtualDeviceLab
