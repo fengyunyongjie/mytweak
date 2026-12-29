@@ -62,6 +62,22 @@ Description: 状态栏时间后显示火焰与星光，用于版本升级降级�
 Author: fengyn
 Name: Hello Tweak
 
+Package: com.fengyn.iosproxy
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: fengyn
+Installed-Size: 92
+Depends: firmware (>= 15.0)
+Filename: debs/com.fengyn.iosproxy_0.1.0_iphoneos-arm64.deb
+Size: 9910
+MD5sum: 814e56e9fade6f3b0d516c8f33aa3f72
+SHA1: 9ac63202c7eaa640f609feb033ff244f0f0b3db3
+SHA256: fbff8f51179f51d37949ebae7d0bce7c47b62db272f5c8d1b441286ec1e73e48
+Section: Utilities
+Description: Rootless jailbreak daemon for authenticated HTTP proxy changes
+Author: fengyn
+Name: iOS Proxy Control Daemon
+
 Package: com.nitin.keychaineditor
 Version: 2.1
 Architecture: iphoneos-arm
