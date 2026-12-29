@@ -63,16 +63,16 @@ Author: fengyn
 Name: Hello Tweak
 
 Package: com.fengyn.iosproxy
-Version: 0.1.0
+Version: 0.1.1
 Architecture: iphoneos-arm64
 Maintainer: fengyn
 Installed-Size: 92
 Depends: firmware (>= 15.0)
-Filename: debs/com.fengyn.iosproxy_0.1.0_iphoneos-arm64.deb
-Size: 9910
-MD5sum: 814e56e9fade6f3b0d516c8f33aa3f72
-SHA1: 9ac63202c7eaa640f609feb033ff244f0f0b3db3
-SHA256: fbff8f51179f51d37949ebae7d0bce7c47b62db272f5c8d1b441286ec1e73e48
+Filename: debs/com.fengyn.iosproxy_0.1.1_iphoneos-arm64.deb
+Size: 10824
+MD5sum: 5a3fefb073a537fc81b895a351d888c0
+SHA1: c2d25888d2ffc47337649f9ec58665c3e42c6fa0
+SHA256: 69dde6be813addd8223337150e95209c50957dbcfe162e37759202e257395c85
 Section: Utilities
 Description: Rootless jailbreak daemon for authenticated HTTP proxy changes
 Author: fengyn
